@@ -1,0 +1,2 @@
+{"timestamp": "2026-12-04T19:09:04", "etiqueta": "salarios", "tabla_origen": "raw_salarios", "tabla_destino": "extracted_salarios", "batch_id": 1, "filas_leidas": 151445, "filas_nuevas": 151445, "filas_acumuladas": 151445, "tipo": "full_load", "estado": "exitoso", "error": null}
+{"timestamp": "2026-12-04T19:09:17", "etiqueta": "salarios", "tabla_origen": "raw_salarios", "tabla_destino": "extracted_salarios", "batch_id": 1, "filas_leidas": 151445, "filas_nuevas": 0, "filas_acumuladas": 151445, "tipo": "incremental", "estado": "exitoso", "error": null}
